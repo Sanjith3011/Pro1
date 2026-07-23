@@ -1,0 +1,1 @@
+document.getElementById("btn").onclick=()=>document.getElementById("msg").textContent="Button clicked!";
